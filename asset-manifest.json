@@ -1,16 +1,16 @@
 {
   "files": {
-    "main.css": "/cristobalcito.github.io/static/css/main.269be31e.css",
-    "main.js": "/cristobalcito.github.io/static/js/main.ddeb2651.js",
-    "static/js/453.cd2050df.chunk.js": "/cristobalcito.github.io/static/js/453.cd2050df.chunk.js",
-    "static/media/logo.svg": "/cristobalcito.github.io/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
-    "index.html": "/cristobalcito.github.io/index.html",
-    "main.269be31e.css.map": "/cristobalcito.github.io/static/css/main.269be31e.css.map",
-    "main.ddeb2651.js.map": "/cristobalcito.github.io/static/js/main.ddeb2651.js.map",
-    "453.cd2050df.chunk.js.map": "/cristobalcito.github.io/static/js/453.cd2050df.chunk.js.map"
+    "main.css": "/static/css/main.269be31e.css",
+    "main.js": "/static/js/main.7545618b.js",
+    "static/js/453.cd2050df.chunk.js": "/static/js/453.cd2050df.chunk.js",
+    "static/media/logo.svg": "/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/index.html",
+    "main.269be31e.css.map": "/static/css/main.269be31e.css.map",
+    "main.7545618b.js.map": "/static/js/main.7545618b.js.map",
+    "453.cd2050df.chunk.js.map": "/static/js/453.cd2050df.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.269be31e.css",
-    "static/js/main.ddeb2651.js"
+    "static/js/main.7545618b.js"
   ]
 }
