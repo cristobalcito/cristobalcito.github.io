@@ -52,9 +52,9 @@ function App() {
             <table>
               <tbody>
                 <tr>
-                  <th><a href="" className="projects">My Projects</a></th>
-                  <th><a href="" className="about">About Me</a></th>
-                  <th><a href="" className="art">3D Art</a></th>
+                  <th><a href="#/projects" className="projects">My Projects</a></th>
+                  <th><a href="#/about" className="about">About Me</a></th>
+                  <th><a href="#/art" className="art">3D Art</a></th>
                 </tr>
               </tbody>
             </table>
